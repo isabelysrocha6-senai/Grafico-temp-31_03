@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(33, 31, 31);
+}
+.fundo{
+    display: flex;
+    width: 900px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(157, 72, 237), rgb(193, 237, 72);
+    background-image: linear-gradient(90deg, rgb(157, 72, 237), rgb(193, 237, 72));
+}
+.grafico{
+    color: azure;
+    font-size: 120px;
+}
